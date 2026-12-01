@@ -1,0 +1,27 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"EngineVersion": "5.8.0",
+	"FriendlyName": "Shared Game Settings",
+	"Description": "Define user game settings with their own apply logic in C++ or Blueprint, saved to a JSON preferences file.",
+	"Category": "Shared Framework",
+	"CreatedBy": "Nicolas Pauchet",
+	"CreatedByURL": "",
+	"DocsURL": "https://github.com/exoo-dev/SharedGameSettings/blob/main/Docs/DOCUMENTATION.md",
+	"MarketplaceURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SharedGameSettings",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}
