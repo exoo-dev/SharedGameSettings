@@ -185,6 +185,7 @@ Display Screen, Window Mode, Aspect Ratio and Resolution only make sense togethe
 |---|---|
 | `FindSettingByID(ID)` | The player's setting with this ID, or null. |
 | `FindSettingByClass(Class)` | The first setting of this class or a subclass (`FindSetting<T>()` in C++). |
+| `GetSettingsInCategory(Category)` | The player's settings in this `Setting Category`, in collection order, e.g. to create one row per setting in a menu tab. |
 | `ApplyAllSettings()` | Applies every registered setting, e.g. after a bulk load. |
 | `ResetAllSettings()` | Resets every registered setting to its default. |
 | `HasPendingChanges()` / `ApplyPendingChanges()` / `RevertPendingChanges()` | Staged edits of every setting. |

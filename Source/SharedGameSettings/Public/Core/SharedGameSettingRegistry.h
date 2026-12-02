@@ -46,6 +46,10 @@ public:
 		return Cast<SettingType>(FindSettingByClass(SettingType::StaticClass()));
 	}
 
+	/** Returns the registered settings in Category, in collection order, e.g. to build one menu tab. */
+	UFUNCTION(BlueprintCallable, Category = "SharedGameSettings|Setting")
+	TArray<USharedGameSetting*> GetSettingsInCategory(FName Category) const;
+
 	/** Applies every registered setting (e.g. on startup or after a bulk load). */
 	UFUNCTION(BlueprintCallable, Category = "SharedGameSettings|Setting")
 	void ApplyAllSettings();

@@ -145,6 +145,20 @@ USharedGameSetting* USharedGameSettingRegistry::FindSettingByClass(const TSubcla
 	return nullptr;
 }
 
+TArray<USharedGameSetting*> USharedGameSettingRegistry::GetSettingsInCategory(FName Category) const
+{
+	// Map iteration follows registration order because settings are never removed.
+	TArray<USharedGameSetting*> CategorySettings;
+	for (const TPair<FName, TObjectPtr<USharedGameSetting>>& Pair : RegisteredSettings)
+	{
+		if (USharedGameSetting* Setting = Pair.Value; IsValid(Setting) && Setting->SettingCategory == Category)
+		{
+			CategorySettings.Add(Setting);
+		}
+	}
+	return CategorySettings;
+}
+
 void USharedGameSettingRegistry::ApplyAllSettings()
 {
 	for (const TPair<FName, TObjectPtr<USharedGameSetting>>& Pair : RegisteredSettings)
