@@ -4,7 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "Core/SharedGameSettingValueDiscrete.h"
-#include "GenericPlatform/GenericWindowDefinition.h"
+#include "GenericPlatform/GenericWindow.h"
 #include "Utils/SharedResolutionUtils.h"
 #include "SharedGameSettingValueDiscrete_Display.generated.h"
 

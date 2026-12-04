@@ -1,7 +1,7 @@
 ﻿{
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0",
+	"VersionName": "1.0.1",
 	"EngineVersion": "5.8.0",
 	"FriendlyName": "Shared Game Settings",
 	"Description": "Define user game settings with their own apply logic in C++ or Blueprint, saved to a JSON preferences file.",

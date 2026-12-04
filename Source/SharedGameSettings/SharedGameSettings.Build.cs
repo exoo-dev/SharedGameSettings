@@ -10,6 +10,7 @@ public class SharedGameSettings : ModuleRules
 
 		PublicDependencyModuleNames.AddRange(new string[]
 			{
+				"ApplicationCore",
 				"Core",
 				"CoreUObject",
 				"DeveloperSettings",
@@ -20,7 +21,6 @@ public class SharedGameSettings : ModuleRules
 
 		PrivateDependencyModuleNames.AddRange(new string[]
 			{
-				"ApplicationCore",
 				"AudioMixer",
 				"AudioMixerCore",
 				"RHI",
