@@ -2,7 +2,7 @@
 
 A game settings framework where each setting is a small object, written in C++ or Blueprint, that knows how to read, write and apply one value.
 
-**Version** 1.0.1 · **Unreal Engine** 5.8
+**Version** 1.0.2 · **Unreal Engine** 5.8
 
 ## Features
 

@@ -2,7 +2,7 @@
 
 **Shared Game Settings** is a game settings framework: each setting is a small object, written in C++ or Blueprint, that knows how to read, write and apply one value. The plugin handles the rest: Apply / Revert, Reset to default, saving the player's choices, change events, and a widget base for your settings menu. It ships ready-made video, display and audio settings.
 
-Version 1.0.1 — supports Unreal Engine 5.8.
+Version 1.0.2 — supports Unreal Engine 5.8.
 
 ---
 
